@@ -30,8 +30,8 @@ Environmental sensor data contains important information such as humidity, press
 ```
 /*
 Program to implement the Random Forest Algorithm to predict daily temperature , PM2.5 pollution level and Energy based on environmental sensor data.
-Developed by: Dharshana A S
-RegisterNumber: 212224220022
+Developed by: Vignesh V
+RegisterNumber: 212224040357
 */
 ```
 ```
